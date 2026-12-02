@@ -1,6 +1,4 @@
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FF0033&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+YasithaLR18;UI%2FUX+Designer+%C2%B7+Full-Stack+Developer;Build+%E2%86%92+Break+%E2%86%92+Fix+%E2%86%92+Repeat;Trying+to+think+beyond+the+human+mind" alt="Typing SVG" /></a>
-</p>
+
 
 <img src="top.gif" alt="YasithaLR18 terminal" width="100%" />
 
