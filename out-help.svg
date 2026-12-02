@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="980" height="169" viewBox="0 0 980 169">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}</style>
+<rect width="980" height="169" fill="#0d0303"/>
+
+<text x="22" y="26"><tspan fill="#f2e4e4">Available commands:</tspan></text>
+<text x="22" y="47"><tspan fill="#ff4d4d">  whoami       </tspan><tspan fill="#f2e4e4">who is behind this terminal</tspan></text>
+<text x="22" y="68"><tspan fill="#ff4d4d">  ./pwn-self   </tspan><tspan fill="#f2e4e4">what I do for fun</tspan></text>
+<text x="22" y="89"><tspan fill="#ff4d4d">  cat stack    </tspan><tspan fill="#f2e4e4">my toolbox</tspan></text>
+<text x="22" y="110"><tspan fill="#ff4d4d">  stats        </tspan><tspan fill="#f2e4e4">contribution graph</tspan></text>
+<text x="22" y="131"><tspan fill="#ff4d4d">  contact      </tspan><tspan fill="#f2e4e4">ping me</tspan></text>
+<text x="22" y="152"><tspan fill="#ff4d4d">  sudo         </tspan><tspan fill="#f2e4e4">try it</tspan></text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="980" height="127" viewBox="0 0 980 127">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}</style>
+<rect width="980" height="127" fill="#0d0303"/>
+
+<text x="22" y="26"><tspan fill="#f2e4e4">[*] target: my_own_product  (scope: mine, always)</tspan></text>
+<text x="22" y="47"><tspan fill="#f2e4e4">[*] recon ............ done</tspan></text>
+<text x="22" y="68"><tspan fill="#f2e4e4">[*] fuzzing inputs ... done</tspan></text>
+<text x="22" y="89"><tspan fill="#ff4d4d">[+] found: 1 vulnerability  → patched before anyone else found it</tspan></text>
+<text x="22" y="110"><tspan fill="#ff0033" font-weight="bold">[✓] build → break → fix → repeat</tspan></text>
+</svg>

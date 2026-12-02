@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="980" height="40" viewBox="0 0 980 40">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}</style>
+<rect width="980" height="40" fill="#0d0303"/>
+<rect x="14" y="5" width="952" height="30" rx="4" fill="#160606" stroke="#4a0a10"/>
+<text x="26" y="25"><tspan fill="#ff0033" font-weight="bold">➜ </tspan><tspan fill="#ff4d4d">~ </tspan><tspan fill="#f2e4e4">sudo rm -rf /</tspan></text>
+<text x="954" y="25" text-anchor="end" fill="#9a7b7b">try it ▸</text></svg>

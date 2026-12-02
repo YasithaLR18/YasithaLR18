@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="980" height="64" viewBox="0 0 980 64">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}</style>
+<rect width="980" height="64" fill="#0d0303"/>
+
+<text x="22" y="26"><tspan fill="#ff0033">[sudo] password for visitor: ********</tspan></text>
+<text x="22" y="47"><tspan fill="#ff0033" font-weight="bold">visitor is not in the sudoers file. This incident will be reported.</tspan></text>
+</svg>

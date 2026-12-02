@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="980" height="190" viewBox="0 0 980 190">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}</style>
+<rect width="980" height="190" fill="#0d0303"/>
+
+<text x="22" y="26"><tspan fill="#f2e4e4">~/stack</tspan></text>
+<text x="22" y="47"><tspan fill="#9a7b7b">├── </tspan><tspan fill="#ff4d4d">languages   </tspan><tspan fill="#f2e4e4">TypeScript · JavaScript · C# · SQL · Bash</tspan></text>
+<text x="22" y="68"><tspan fill="#9a7b7b">├── </tspan><tspan fill="#ff4d4d">frontend    </tspan><tspan fill="#f2e4e4">React · Next.js · Tailwind · Three.js</tspan></text>
+<text x="22" y="89"><tspan fill="#9a7b7b">├── </tspan><tspan fill="#ff4d4d">backend     </tspan><tspan fill="#f2e4e4">Node.js · .NET · Supabase · Firebase</tspan></text>
+<text x="22" y="110"><tspan fill="#9a7b7b">├── </tspan><tspan fill="#ff4d4d">data        </tspan><tspan fill="#f2e4e4">PostgreSQL · MongoDB</tspan></text>
+<text x="22" y="131"><tspan fill="#9a7b7b">├── </tspan><tspan fill="#ff4d4d">ops         </tspan><tspan fill="#f2e4e4">Docker · Vercel · Git · Linux</tspan></text>
+<text x="22" y="152"><tspan fill="#9a7b7b">├── </tspan><tspan fill="#ff4d4d">security    </tspan><tspan fill="#f2e4e4">self-taught ethical hacking</tspan></text>
+<text x="22" y="173"><tspan fill="#9a7b7b">└── </tspan><tspan fill="#ff4d4d">design      </tspan><tspan fill="#f2e4e4">Figma</tspan></text>
+</svg>
